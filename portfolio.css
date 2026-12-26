@@ -744,3 +744,22 @@ h2.cont-title{
   h3.exp:hover,
   div .exp-desc1:hover { transform: none; }
 }
+
+
+/* ===== Écrans d'ordinateur ===== */
+@media (min-width: 1201px) {
+  body { overflow-x: clip; }
+
+  nav { gap: 24px; justify-content: space-between; padding: 20px max(6%, (100% - 1400px) / 2); }
+  h1, div.entete, .btn-discut { margin-left: 0; }
+  div.entete { gap: 32px; }
+
+  .desc { gap: 40px; justify-content: space-between; align-items: flex-start; margin: 0; padding: 0 max(6%, (100% - 1400px) / 2); }
+  .div-desc { margin-left: 0; }
+
+  .title1-2 { margin-left: max(12%, (100% - 1200px) / 2); }
+  .aptitude { flex-wrap: wrap; justify-content: center; gap: clamp(24px, 5vw, 90px); margin: 0; padding: 0 6%; }
+
+  .experience { margin: 0 auto; width: min(900px, 88%); }
+  div .exp-desc1 { width: 100%; height: auto; }
+}
